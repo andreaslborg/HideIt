@@ -37,7 +37,7 @@ public class HideItBlockListPropertyValueConverter : BlockListPropertyValueConve
       IElementCacheService elementCacheService,
       IEnumerable<IHideItBlockListFilter> filters )
       : base( proflog, blockConverter, contentTypeService, apiElementBuilder, jsonSerializer, constructorCache, variationContextAccessor, blockEditorVarianceHandler, languageService, propertyRenderingContextAccessor, elementCacheService ) {
-    _filters = filters.ToArray();
+    _filters = [.. filters];
   }
 
   /// <inheritdoc />

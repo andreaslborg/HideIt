@@ -9,11 +9,7 @@ namespace HideIt;
 public partial class HideItSettings {
   private static readonly System.Text.RegularExpressions.Regex _propertyAliasPattern = MyRegex();
 
-  private static readonly HashSet<string> _unsafeJavascriptPropertyAliases = new( StringComparer.Ordinal ) {
-    "__proto__",
-    "constructor",
-    "prototype"
-  };
+  private static readonly HashSet<string> _unsafeJavascriptPropertyAliases = ["__proto__", "constructor", "prototype"];
 
   /// <summary>
   /// The configuration section name.
