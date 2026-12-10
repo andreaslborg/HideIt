@@ -31,18 +31,16 @@ Hide It replaces Umbraco's built-in block property value converters. Hidden bloc
 
 ## Requirements
 
-- Umbraco **17.5+** _(that's when [block actions](https://releases.umbraco.com/release/umbraco/Umbraco-CMS/17.5.0) became a thing)_, **18.x**, or **19.x** (pre-release)
+- Umbraco **17.5+** _(that's when [block actions](https://releases.umbraco.com/release/umbraco/Umbraco-CMS/17.5.0) became a thing)_, **18.x**, or **19.x**
 - .NET 10.0 (.NET 11 for Umbraco 19)
 
 ## Versions
 
 | Package Version        | Umbraco Version    |
 |-------------------------|---------------------|
-| 19.x _(pre-release)_   | 19.0.0-beta1+       |
+| 19.x                    | 19.0.0+              |
 | 18.x                    | 18.0.0 - 18.x       |
 | 17.x                    | 17.5.0 - 17.x       |
-
-> **Note:** `19.x` tracks Umbraco 19, which is currently in **beta**. These releases are published as GitHub/NuGet pre-releases and may contain breaking changes until Umbraco 19 reaches a stable (GA) release.
 
 ## Advanced / Extensibility
 
