@@ -36,7 +36,7 @@ public class HideItBlockGridPropertyValueConverter : BlockGridPropertyValueConve
       IElementCacheService elementCacheService,
       IEnumerable<IHideItBlockGridFilter> filters )
       : base( proflog, blockConverter, jsonSerializer, apiElementBuilder, constructorCache, variationContextAccessor, blockEditorVarianceHandler, languageService, propertyRenderingContextAccessor, elementCacheService ) {
-    _filters = filters.ToArray();
+    _filters = [.. filters];
   }
 
   /// <inheritdoc />
