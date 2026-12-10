@@ -1,7 +1,7 @@
 # Hide It
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![NuGet Version](https://img.shields.io/nuget/v/Our.Umbraco.HideIt.svg)](https://www.nuget.org/packages/Our.Umbraco.HideIt)
+[![NuGet Version](https://img.shields.io/nuget/vpre/Our.Umbraco.HideIt.svg)](https://www.nuget.org/packages/Our.Umbraco.HideIt)
 [![NuGet Downloads](https://img.shields.io/nuget/dt/Our.Umbraco.HideIt.svg)](https://www.nuget.org/packages/Our.Umbraco.HideIt)
 
 Hide It adds block-level visibility control to Umbraco, letting editors toggle blocks on or off without deleting them. It works with both **Block List** and **Block Grid** editors, and requires no changes to your views.
