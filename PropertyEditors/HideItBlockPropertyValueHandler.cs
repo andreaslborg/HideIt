@@ -90,8 +90,8 @@ internal sealed class HideItBlockPropertyValueHandler : IPropertyValueHandler {
     return new HideItIndexValueFactoryBlockValue {
       Layout = blockValue.Layout,
       SettingsData = blockValue.SettingsData,
-      ContentData = blockValue.ContentData.Where( content => !hiddenContentKeys.Contains( content.Key ) ).ToList(),
-      Expose = blockValue.Expose.Where( expose => !hiddenContentKeys.Contains( expose.ContentKey ) ).ToList()
+      ContentData = [.. blockValue.ContentData.Where( content => !hiddenContentKeys.Contains( content.Key ) )],
+      Expose = [.. blockValue.Expose.Where( expose => !hiddenContentKeys.Contains( expose.ContentKey ) )]
     };
   }
 

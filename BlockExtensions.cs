@@ -139,7 +139,7 @@ public static class BlockExtensions {
     // Areas is typed as IEnumerable<BlockGridArea>, but is backed by an indexable
     // collection (an empty array by default). Avoid materializing a new list unless
     // it genuinely isn't already indexable.
-    IReadOnlyList<BlockGridArea> areas = item.Areas as IReadOnlyList<BlockGridArea> ?? item.Areas.ToList();
+    IReadOnlyList<BlockGridArea> areas = item.Areas as IReadOnlyList<BlockGridArea> ?? [.. item.Areas];
     if ( areas.Count == 0 ) {
       return item;
     }
